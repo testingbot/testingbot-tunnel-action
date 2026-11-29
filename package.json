@@ -34,7 +34,7 @@
   ],
   "devDependencies": {
     "@types/mocha": "^10.0.10",
-    "@types/node": "^24.0.0",
+    "@types/node": "^24.19.4",
     "@types/sinon": "^22.0.2",
     "esbuild": "^0.28.2",
     "eslint": "^10.15.0",
@@ -46,7 +46,7 @@
     "prettier": "^3.10.1",
     "sinon": "^22.1.0",
     "typescript": "^6.0.2",
-    "typescript-eslint": "^8.73.0",
+    "typescript-eslint": "^8.74.0",
     "webdriverio": "^10.2.0"
   },
   "overrides": {
